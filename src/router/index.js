@@ -19,7 +19,7 @@ const routes = [
       import(/* webpackChunkName: "about" */ "../views/AboutView.vue"),
   },
   {
-    path: "/hola",
+    path: "/hola/:id",
     name: "hola-mundo",
     component: HolaMundo,
   },
